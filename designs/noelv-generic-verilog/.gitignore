@@ -1,0 +1,4 @@
+/out/
+/sim_build*/
+results_*.xml*
+__pycache__/
